@@ -1,3 +1,35 @@
+<!-- Project profile: repository-derived identity and capability summary. Existing documentation follows unchanged. -->
+
+# Sportswear Warehouse | نظام إدارة مخزن الملابس الرياضية
+
+> **Every stock quantity has a movement that explains it.**
+
+*Public case-study walkthrough · private full application*
+
+<p align="center"><img src="assets/stock-count-step-4.png" alt="Demo-data walkthrough: approved count-adjustment movement" width="740" /><br/><em>Demo-data walkthrough: approved count-adjustment movement</em></p>
+
+## Project at a glance
+
+A documented example of an inventory system where corrections are auditable movements rather than direct balance edits.
+
+- Capture starting balance, enter counted quantity and present the difference for manager review.
+- Demonstrate an approved stock adjustment and the resulting explained balance.
+- Four existing demo-data illustrations document the complete count workflow.
+
+| Identity & build | Details |
+|---|---|
+| Visual identity | Existing Arabic RTL workflow illustrations, movement-centered identity; no standalone logo or full source in this repository. |
+| Technology | Showcase repository (Markdown + PNG illustrations); underlying application described as React / TypeScript / tRPC / PostgreSQL |
+| Scope | Documentation only. No customer data or underlying private source code; walkthrough data is illustrative. |
+
+**Explore:** [Capture balance](assets/stock-count-step-1.png) · [Enter actual count](assets/stock-count-step-2.png) · [Manager review](assets/stock-count-step-3.png) · [Record movement](assets/stock-count-step-4.png)
+
+_This profile is based on the repository's existing source, assets and documentation; configured links are not a fresh live deployment or test claim._
+
+---
+
+## Original project documentation
+
 <div dir="rtl" align="right">
 
 # نظام إدارة مخزن الملابس الرياضية
